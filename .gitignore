@@ -1,0 +1,8 @@
+data/raw/dem/*.tif
+data/processed/dem_sf_merged.tif
+data/processed/dem_sf_clipped.tif
+data/processed/hillshade_sf.tif
+data/processed/low_elevation.tif
+.DS_Store
+**/.DS_Store
+*.lck
